@@ -1,0 +1,16 @@
+{
+  "run_id": "48306478962",
+  "schema_version": 3,
+  "vm": {
+    "vcpus": 4,
+    "memory_mib": 13824,
+    "disk_virtual_bytes": 68719476736,
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "acceleration": "kvm",
+    "machine": "q35-10.0",
+    "firmware": "UEFI / OVMF",
+    "tpm": "TPM 2.0",
+    "image_source": "custom"
+  },
+  "encrypted_endpoint": "V7B0hTDrYX+zQRs53I3SDGvlmfox0YAPkZidA/PQlHevEevm96G+aumo/Emvc2J75biz0HaoGTO+aCvLbQ+k4z0AXAaO7OFmJWKvtz6jDT3wWuTuRScztZvEVM2gsLh6XVOAdNDzi/hc7UjPAry/CV0fr67g95tHVEnZljwmuSGl3WYaGcZ4pDOfS1FL2JP7Bzh82qihbI9+vpTv"
+}
